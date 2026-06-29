@@ -1,0 +1,118 @@
+2026-06-23 19:16:03,779 INFO Loading robots.txt: https://masothue.com/robots.txt
+2026-06-23 19:16:04,235 INFO Fetching listing page 1: https://masothue.com/tra-cuu-ma-so-thue-doanh-nghiep-moi-thanh-lap/
+2026-06-23 19:16:04,770 INFO Parsed 25 companies from listing page 1
+2026-06-23 19:16:08,041 INFO Fetching detail: https://masothue.com/0901244731-cong-ty-tnhh-tnhh-bat-dong-san-maybach-land
+2026-06-23 19:16:12,498 INFO Fetching detail: https://masothue.com/5702229424-cong-ty-tnhh-thuong-mai-va-san-xuat-t-pu
+2026-06-23 19:16:16,878 INFO Fetching detail: https://masothue.com/1001333395-cong-ty-tnhh-thuong-mai-va-san-xuat-hoang-gia-luxury
+2026-06-23 19:16:20,891 INFO Fetching detail: https://masothue.com/2803234760-cong-ty-tnhh-mtv-vietsing
+2026-06-23 19:16:25,683 INFO Fetching detail: https://masothue.com/6101315342-cong-ty-tnhh-dich-vu-tm-sx-thien-loc-phat
+2026-06-23 19:16:29,469 INFO Fetching detail: https://masothue.com/3703489414-cong-ty-tnhh-vlxd-hp
+2026-06-23 19:16:33,048 INFO Fetching detail: https://masothue.com/1201731682-cong-ty-tnhh-kim-ngan-trang
+2026-06-23 19:16:36,957 INFO Fetching detail: https://masothue.com/1001333412-cong-ty-tnhh-thuong-mai-xay-dung-va-van-tai-minh-huong
+2026-06-23 19:16:41,111 INFO Fetching detail: https://masothue.com/1001333437-cong-ty-co-phan-duoc-pham-hai-hung-topharco
+2026-06-23 19:16:44,541 INFO Fetching detail: https://masothue.com/2803234778-cong-ty-tnhh-thuong-mai-ha-phat-th
+2026-06-23 19:16:48,497 INFO Fetching detail: https://masothue.com/2803234753-cong-ty-tnhh-dang-tron-nghia
+2026-06-23 19:16:52,977 INFO Fetching detail: https://masothue.com/0319609491-cong-ty-tnhh-coreway-shipping
+2026-06-23 19:16:57,432 INFO Fetching detail: https://masothue.com/0111546450-cong-ty-tnhh-xay-dung-noi-that-t-t-viet-nam
+2026-06-23 19:17:01,565 INFO Fetching detail: https://masothue.com/1402232475-cong-ty-tnhh-moi-truong-xanh-hoa-hung
+2026-06-23 19:17:06,049 INFO Fetching detail: https://masothue.com/4202061404-cong-ty-co-phan-logistics-cam-hiep-khanh-hoa
+2026-06-23 19:17:10,190 INFO Fetching detail: https://masothue.com/1201731675-cong-ty-tnhh-anh-sang-viet-media
+2026-06-23 19:17:15,038 INFO Fetching detail: https://masothue.com/0111546355-cong-ty-co-phan-phat-trien-duc-quy
+2026-06-23 19:17:18,405 INFO Fetching detail: https://masothue.com/0111531983-001-chi-nhanh-cong-ty-tnhh-frico-viet-nam
+2026-06-23 19:17:21,994 INFO Fetching detail: https://masothue.com/0319609540-cong-ty-tnhh-dien-may-mega
+2026-06-23 19:17:26,117 INFO Fetching detail: https://masothue.com/2803234721-lop-mam-non-doc-lap-tu-thuc-hoa-huong-duong-1
+2026-06-23 19:17:30,479 INFO Fetching detail: https://masothue.com/0111546482-cong-ty-tnhh-vinatax-ke-toan-tu-van-thue
+2026-06-23 19:17:34,424 INFO Fetching detail: https://masothue.com/3703489407-cong-ty-tnhh-vat-lieu-xay-dung-gia-phat-binh-duong
+2026-06-23 19:17:37,840 INFO Fetching detail: https://masothue.com/0901244763-cong-ty-tnhh-san-xuat-va-thuong-mai-novawood
+2026-06-23 19:17:42,197 INFO Fetching detail: https://masothue.com/5500685858-cong-ty-co-phan-chill-food-viet-nam
+2026-06-23 19:17:45,631 INFO Fetching detail: https://masothue.com/1801833326-ban-quan-ly-du-an-dau-tu-xay-dung-phuong-cai-rang
+2026-06-23 19:17:45,749 INFO Stored 25 new companies from page 1
+2026-06-23 19:17:45,749 INFO Done. seen=25 new=25 dry_run=False
+2026-06-23 19:18:55,432 INFO Loading robots.txt: https://masothue.com/robots.txt
+2026-06-23 19:18:55,957 INFO Fetching listing page 1: https://masothue.com/tra-cuu-ma-so-thue-doanh-nghiep-moi-thanh-lap/
+2026-06-23 19:18:56,557 INFO Parsed 25 companies from listing page 1
+2026-06-23 19:19:01,544 INFO Fetching detail: https://masothue.com/0901244731-cong-ty-tnhh-tnhh-bat-dong-san-maybach-land
+2026-06-23 19:19:06,619 INFO Fetching detail: https://masothue.com/5702229424-cong-ty-tnhh-thuong-mai-va-san-xuat-t-pu
+2026-06-23 19:19:11,637 INFO Fetching detail: https://masothue.com/1001333395-cong-ty-tnhh-thuong-mai-va-san-xuat-hoang-gia-luxury
+2026-06-23 19:19:15,406 INFO Fetching detail: https://masothue.com/2803234760-cong-ty-tnhh-mtv-vietsing
+2026-06-23 19:19:19,469 INFO Fetching detail: https://masothue.com/6101315342-cong-ty-tnhh-dich-vu-tm-sx-thien-loc-phat
+2026-06-23 19:19:22,647 INFO Fetching detail: https://masothue.com/3703489414-cong-ty-tnhh-vlxd-hp
+2026-06-23 19:19:27,128 INFO Fetching detail: https://masothue.com/1201731682-cong-ty-tnhh-kim-ngan-trang
+2026-06-23 19:19:31,845 INFO Fetching detail: https://masothue.com/1001333412-cong-ty-tnhh-thuong-mai-xay-dung-va-van-tai-minh-huong
+2026-06-23 19:19:35,380 INFO Fetching detail: https://masothue.com/1001333437-cong-ty-co-phan-duoc-pham-hai-hung-topharco
+2026-06-23 19:19:39,625 INFO Fetching detail: https://masothue.com/2803234778-cong-ty-tnhh-thuong-mai-ha-phat-th
+2026-06-23 19:19:43,898 INFO Fetching detail: https://masothue.com/2803234753-cong-ty-tnhh-dang-tron-nghia
+2026-06-23 19:19:47,279 INFO Fetching detail: https://masothue.com/0319609491-cong-ty-tnhh-coreway-shipping
+2026-06-23 19:19:50,798 INFO Fetching detail: https://masothue.com/0111546450-cong-ty-tnhh-xay-dung-noi-that-t-t-viet-nam
+2026-06-23 19:19:54,459 INFO Fetching detail: https://masothue.com/1402232475-cong-ty-tnhh-moi-truong-xanh-hoa-hung
+2026-06-23 19:19:58,375 INFO Fetching detail: https://masothue.com/4202061404-cong-ty-co-phan-logistics-cam-hiep-khanh-hoa
+2026-06-23 19:20:01,600 INFO Fetching detail: https://masothue.com/1201731675-cong-ty-tnhh-anh-sang-viet-media
+2026-06-23 19:20:05,096 INFO Fetching detail: https://masothue.com/0111546355-cong-ty-co-phan-phat-trien-duc-quy
+2026-06-23 19:20:09,798 INFO Fetching detail: https://masothue.com/0111531983-001-chi-nhanh-cong-ty-tnhh-frico-viet-nam
+2026-06-23 19:20:13,365 INFO Fetching detail: https://masothue.com/0319609540-cong-ty-tnhh-dien-may-mega
+2026-06-23 19:20:17,032 INFO Fetching detail: https://masothue.com/2803234721-lop-mam-non-doc-lap-tu-thuc-hoa-huong-duong-1
+2026-06-23 19:20:21,696 INFO Fetching detail: https://masothue.com/0111546482-cong-ty-tnhh-vinatax-ke-toan-tu-van-thue
+2026-06-23 19:20:26,397 INFO Fetching detail: https://masothue.com/3703489407-cong-ty-tnhh-vat-lieu-xay-dung-gia-phat-binh-duong
+2026-06-23 19:20:31,334 INFO Fetching detail: https://masothue.com/0901244763-cong-ty-tnhh-san-xuat-va-thuong-mai-novawood
+2026-06-23 19:20:34,477 INFO Fetching detail: https://masothue.com/5500685858-cong-ty-co-phan-chill-food-viet-nam
+2026-06-23 19:20:37,815 INFO Fetching detail: https://masothue.com/1801833326-ban-quan-ly-du-an-dau-tu-xay-dung-phuong-cai-rang
+2026-06-23 19:20:37,940 INFO Stored 25 new companies from page 1
+2026-06-23 19:20:37,940 INFO Done. seen=25 new=25 dry_run=False
+2026-06-23 19:26:36,621 INFO Loading robots.txt: https://masothue.com/robots.txt
+2026-06-23 19:26:37,108 INFO Fetching listing source 1/2 page 1: https://masothue.com/tra-cuu-ma-so-thue-theo-tinh/ha-noi-7
+2026-06-23 19:26:37,795 INFO Parsed 25 companies from listing page 1
+2026-06-23 19:26:42,571 INFO Fetching detail: https://masothue.com/0111546588-cong-ty-co-phan-phat-trien-ha-tang-do-thi-phu-gia
+2026-06-23 19:26:47,285 INFO Fetching detail: https://masothue.com/0111547221-cong-ty-co-phan-mito-green
+2026-06-23 19:26:52,071 INFO Fetching detail: https://masothue.com/0111526729-035-cong-ty-tnhh-navico-plus-chi-nhanh-hn12
+2026-06-23 19:26:56,032 INFO Fetching detail: https://masothue.com/0111546450-cong-ty-tnhh-xay-dung-noi-that-t-t-viet-nam
+2026-06-23 19:26:59,780 INFO Fetching detail: https://masothue.com/0111546355-cong-ty-co-phan-phat-trien-duc-quy
+2026-06-23 19:27:03,532 INFO Fetching detail: https://masothue.com/0111546482-cong-ty-tnhh-vinatax-ke-toan-tu-van-thue
+2026-06-23 19:27:08,435 INFO Fetching detail: https://masothue.com/0111547239-cong-ty-tnhh-duoc-pham-duc-chi
+2026-06-23 19:27:12,834 INFO Fetching detail: https://masothue.com/0111547246-cong-ty-tnhh-san-xuat-va-thuong-mai-dv-noi-that-duc-tam
+2026-06-23 19:27:17,235 INFO Fetching detail: https://masothue.com/0111547197-cong-ty-tnhh-kien-truc-vuong-gia
+2026-06-23 19:27:21,922 INFO Fetching detail: https://masothue.com/0111546563-cong-ty-co-phan-san-xuat-thuong-mai-titan
+2026-06-23 19:27:26,139 INFO Fetching detail: https://masothue.com/0111547207-cong-ty-tnhh-thuong-mai-va-xay-dung-danh-thanh-phat
+2026-06-23 19:27:30,508 INFO Fetching detail: https://masothue.com/0111547214-cong-ty-tnhh-phat-trien-dich-vu-mai-tin
+2026-06-23 19:27:34,792 INFO Fetching detail: https://masothue.com/0111546436-cong-ty-tnhh-nexa-solution
+2026-06-23 19:27:38,354 INFO Fetching detail: https://masothue.com/0104883776-001-chi-nhanh-cong-ty-co-phan-phat-trien-nang-luong-dai-lam
+2026-06-23 19:27:42,599 INFO Fetching detail: https://masothue.com/0111545880-cong-ty-tnhh-biohala-biotech-viet-nam
+2026-06-23 19:27:45,950 INFO Fetching detail: https://masothue.com/0111545802-cong-ty-co-phan-dich-vu-cung-cap-thuc-pham-va-suat-an-viet-nam
+2026-06-23 19:27:50,685 INFO Fetching detail: https://masothue.com/0111547101-cong-ty-tnhh-logistics-hoang-phat-toan-cau
+2026-06-23 19:27:55,084 INFO Fetching detail: https://masothue.com/0111546764-cong-ty-tnhh-nha-khoa-quoc-te-smile-beauty
+2026-06-23 19:27:58,570 INFO Fetching detail: https://masothue.com/0111546718-cong-ty-tnhh-feline-tech
+2026-06-23 19:28:01,733 INFO Fetching detail: https://masothue.com/0111546429-cong-ty-tnhh-thiet-bi-nang-thien-an
+2026-06-23 19:28:06,243 INFO Fetching detail: https://masothue.com/0111546972-cong-ty-tnhh-thuong-mai-zhuoxin
+2026-06-23 19:28:09,854 INFO Fetching detail: https://masothue.com/0111546940-cong-ty-co-phan-xay-dung-thuong-mai-dang-quang-construction
+2026-06-23 19:28:14,939 INFO Fetching detail: https://masothue.com/0111546443-cong-ty-co-phan-tu-van-va-xay-dung-phuc-minh
+2026-06-23 19:28:18,503 INFO Fetching detail: https://masothue.com/0111545986-cong-ty-tnhh-van-tai-va-xay-dung-dai-thang-lb
+2026-06-23 19:28:23,605 INFO Fetching detail: https://masothue.com/0111544728-cong-ty-tnhh-minh-viet-duong
+2026-06-23 19:28:23,758 INFO Stored 25 new companies from page 1
+2026-06-23 19:28:27,939 INFO Fetching listing source 2/2 page 1: https://masothue.com/tra-cuu-ma-so-thue-theo-tinh/hai-phong-99
+2026-06-23 19:28:28,074 INFO Parsed 25 companies from listing page 1
+2026-06-23 19:28:31,838 INFO Fetching detail: https://masothue.com/0202358253-cong-ty-tnhh-thuong-mai-dich-vu-dau-tu-thinh-hung
+2026-06-23 19:28:36,102 INFO Fetching detail: https://masothue.com/0202348054-cong-ty-tnhh-thuong-mai-dich-vu-du-lich-trang-duc-vn
+2026-06-23 19:28:39,803 INFO Fetching detail: https://masothue.com/0202347734-cong-ty-tnhh-van-tai-bien-hang-giang
+2026-06-23 19:28:43,537 INFO Fetching detail: https://masothue.com/0202358221-cong-ty-tnhh-xay-dung-va-dich-vu-thuong-mai-minh-hoan
+2026-06-23 19:28:47,543 INFO Fetching detail: https://masothue.com/0801500244-cong-ty-tnhh-duong-phuc-thinh
+2026-06-23 19:28:52,451 INFO Fetching detail: https://masothue.com/0202358158-cong-ty-tnhh-lien-doanh-giai-phap-nang-luong-deepbess-viet-nam
+2026-06-23 19:28:56,918 INFO Fetching detail: https://masothue.com/0801500276-cong-ty-tnhh-vista-digital-media
+2026-06-23 19:29:00,171 INFO Fetching detail: https://masothue.com/0801500251-cong-ty-co-phan-nong-nghiep-xanh-bac-an
+2026-06-23 19:29:03,778 INFO Fetching detail: https://masothue.com/0202357852-cong-ty-tnhh-thuong-mai-va-van-tai-nguyen-anh
+2026-06-23 19:29:07,499 INFO Fetching detail: https://masothue.com/0801500237-cong-ty-tnhh-sun-nipon
+2026-06-23 19:29:11,010 INFO Fetching detail: https://masothue.com/0801499849-cong-ty-tnhh-thuong-mai-va-gia-cong-co-khi-toan-thang
+2026-06-23 19:29:15,508 INFO Fetching detail: https://masothue.com/0311567017-005-chi-nhanh-cong-ty-co-phan-dau-tu-tu-van-cong-nghe-thong-tin-quoc-cuong
+2026-06-23 19:29:18,716 INFO Fetching detail: https://masothue.com/0202358119-cong-ty-tnhh-thuong-mai-vlxd-va-dich-vu-hung-vuong
+2026-06-23 19:29:22,427 INFO Fetching detail: https://masothue.com/0202358038-cong-ty-tnhh-dau-tu-thuong-mai-van-tai-dai-dien-phat
+2026-06-23 19:29:25,949 INFO Fetching detail: https://masothue.com/5702227723-051-cong-ty-tnhh-dau-tu-phat-trien-tuyen-qn-chi-nhanh-hp7
+2026-06-23 19:29:29,752 INFO Fetching detail: https://masothue.com/0202357940-cong-ty-tnhh-trueway-shipping
+2026-06-23 19:29:33,925 INFO Fetching detail: https://masothue.com/0202338680-cong-ty-tnhh-thuong-mai-dinh-diu
+2026-06-23 19:29:37,814 INFO Fetching detail: https://masothue.com/0202358013-cong-ty-tnhh-dich-vu-do-thi-thanh-dat
+2026-06-23 19:29:42,066 INFO Fetching detail: https://masothue.com/0202357901-doanh-nghiep-tu-nhan-vang-bac-duc-khang
+2026-06-23 19:29:46,359 INFO Fetching detail: https://masothue.com/0202346642-cong-ty-tnhh-thuong-mai-chia-khoa-thanh-cong
+2026-06-23 19:29:49,884 INFO Fetching detail: https://masothue.com/0202357919-cong-ty-tnhh-nong-nghiep-xanh-vinafarm
+2026-06-23 19:29:53,749 INFO Fetching detail: https://masothue.com/0202358052-cong-ty-tnhh-dang-khoa-event-productions
+2026-06-23 19:29:57,076 INFO Fetching detail: https://masothue.com/0202357757-cong-ty-tnhh-tu-van-thiet-ke-xay-dung-va-cong-nghe-huy-hoang
+2026-06-23 19:30:01,485 INFO Fetching detail: https://masothue.com/0801500188-cong-ty-tnhh-noi-that-duc-phuc-plastic
+2026-06-23 19:30:04,812 INFO Fetching detail: https://masothue.com/0202358045-cong-ty-tnhh-thuong-mai-khang-an-group
+2026-06-23 19:30:05,053 INFO Stored 25 new companies from page 1
+2026-06-23 19:30:05,053 INFO Done. seen=50 new=50 dry_run=False
